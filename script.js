@@ -1,1 +1,1 @@
-console.log("Website is working");
+console.log("Azab Homemade Kitchen website is running");
